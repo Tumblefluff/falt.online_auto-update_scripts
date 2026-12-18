@@ -37,14 +37,14 @@ Create `/usr/local/sbin/gen.json`:
 
 ```json
 {
-  "tree": {
-    "Name": "🎄",
+  "site1": {
+    "Name": "site1",
     "Port": 443,
     "SSL": 1,
     "IPv": 4
   },
-  "test": {
-    "Name": "test.falt",
+  "site2": {
+    "Name": "site2",
     "Port": 80,
     "SSL": 0,
     "IPv": 6
@@ -64,10 +64,10 @@ Create `/usr/local/sbin/gen.json`:
 ---
 
 ### 3. Add Your API Key to `falt_online_update.sh`
-Open `/usr/local/sbin/falt_online_update.sh` and replace the placeholder API key (`falt_xyz...`) with the key generated in your **My Profile** panel on `falt.online`:
+Open `/usr/local/sbin/falt_online_update.sh` and replace the placeholder API key (`falt_YOUR_API_KEY_HERE`) with the key generated in your **My Profile** panel on `falt.online`:
 
 ```bash
-API_KEY="falt_YOUR_ACTUAL_API_KEY_HERE"
+API_KEY="falt_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
 ```
 
 > **Important:** Keep your API key private. If your key is ever exposed, log into **My Profile** on `falt.online` and click **Generate New Key** to immediately invalidate the old one.
