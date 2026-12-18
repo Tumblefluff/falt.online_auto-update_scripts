@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-GEN_JSON="/path/gen.json"
-OUT_JSON="/path/list.json"
+GEN_JSON="/usr/local/sbin/gen.json"
+OUT_JSON="/usr/local/sbin/list.json"
 API_KEY="falt_YOUR_API_KEY_HERE"
 
 # 1. Regenerate the FALT link JSON
